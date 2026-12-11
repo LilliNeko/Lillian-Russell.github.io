@@ -327,8 +327,8 @@
         title: "If Birds Had Manners",
         created: "2026",
         type: "3D Game Design · Solo Project",
-        short: "",
-        description: "",
+        short: "Two birds, one desperate bathroom trip, and a convenience store clerk who absolutely refuses to accommodate them. If Birds Had Manners is a two-player cooperative game where players must work together to solve environmental puzzles, avoid a patrolling store clerk, and find their way to the bathroom. With throwable objects, pressure plates, and a little creative problem-solving, cooperation is the only way forward.",
+        description: "If Birds Had Manners is a local two-player cooperative game about two birds attempting to reach a bathroom inside a convenience store. Unfortunately, the store clerk isn't particularly fond of birds and has secured the entrance behind a puzzle requiring three pressure plates to be activated simultaneously.\n\nPlayers must work together to find and use objects in their environment, including bread that can be placed on pressure plates to keep them activated. Once inside, however, the challenge isn't over. The store clerk patrols the premises and will chase players if he spots them. Players must navigate around him, coordinate their movements, and retrieve a jerry can from behind the counter to activate another pressure plate and unlock the bathroom.\n\nThe game combines cooperative puzzle-solving, environmental interactions, and stealth, with both players needing to work together to reach the final objective.",
         role: "Programmer, Level Designer",
         team: "Solo",
         tools: "Unity 6.6",
@@ -338,10 +338,17 @@
         mark: "IF<br>BIRDS<br>HAD<br>MANNERS",
         video: "https://www.youtube.com/embed/6goPcioSBe4",
         gallery: ['Images/If-Birds-Had-Manners/SplitScreen.png', 'Images/If-Birds-Had-Manners/LevelView.png', 'Images/If-Birds-Had-Manners/BreadAndPressurePlate.png', 'Images/If-Birds-Had-Manners/DoorsToStore.png', 'Images/If-Birds-Had-Manners/ConvinienceStore.png', 'Images/If-Birds-Had-Manners/NavMesh.png', 'Images/If-Birds-Had-Manners/WinScreen.png'],
-        resources: [],
-        challenge: "",
-        process: "",
-        outcome: ""
+        resources: [
+          {
+            title: "GitHub Repository",
+            description: "View the source code and implementation of If Birds Had Manners.",
+            url: "https://github.com/LilliNeko/If-Birds-Had-Manners",
+            type: "GitHub"
+          }
+        ],
+        challenge: "One of the biggest challenges was getting all the individual gameplay systems to work together reliably. The project involved implementing local multiplayer, player-specific controls, split-screen cameras, object interactions, pressure plates, doors, and enemy AI. Each system needed to function independently while also interacting correctly with the others.\n\nI also had to account for unintended player behavior. For example, players could potentially try to carry the bread into the store rather than using it to activate the outside pressure plates. To prevent this, I implemented an invisible barrier that detects when bread crosses into the restricted area and teleports it back to its original spawn position.\n\nGetting everything working required extensive debugging and testing, particularly when dealing with interactions between multiple gameplay systems.",
+        process: "I developed If Birds Had Manners independently in Unity 6.6 over twelve weeks. Rather than starting with a fully defined game concept, I developed the project incrementally, building its individual systems before deciding on the final theme and experience.\n\nI began by creating the game's initial world, then moved on to implementing its core mechanics, including object interactions, throwable items, pressure plates, and doors. After establishing these systems, I developed the enemy AI, allowing it to follow a patrol route, detect players, and pursue them when spotted.\n\nNext, I implemented local two-player multiplayer, including separate keyboard and controller inputs and split-screen cameras. Once the main gameplay systems were in place, I began developing the game's visual aesthetic and eventually designed the full level around the mechanics I had created.\n\nThe final concept, involving two birds desperately trying to reach a bathroom, came together quite late in development. This gave the existing mechanics and level a cohesive theme and objective, bringing the different elements of the project together into the finished experience.",
+        outcome: "The finished project is a playable cooperative experience that brings together multiplayer functionality, environmental puzzles, object interactions, and enemy AI. Developing it gave me considerable experience implementing interconnected gameplay systems and troubleshooting the kinds of problems that emerge when multiple mechanics need to work together.\n\nHowever, looking back, I would have liked to introduce a greater variety of gameplay mechanics and expand the amount of content. Most of the puzzles rely on pressure plates and doors, which makes the experience less varied than I originally intended. With more development time, I would have liked to introduce additional mechanics and build more varied challenges around them.\n\nDespite these limitations, the project gave me valuable hands-on experience taking a multiplayer game from concept to implementation entirely on my own."
       }
     ];
 
